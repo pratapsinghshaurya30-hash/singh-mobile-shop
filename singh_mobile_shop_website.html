@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Singh Mobile Shop | Home Pickup & Phone Repair</title>
+<meta name="description" content="Singh Mobile Shop - All mobile phone repair services with home pickup and delivery in Robertsganj, Sonbhadra, U.P.">
+<style>
+:root{--yellow:#ffd21f;--black:#111;--dark:#1b1b1b;--white:#fff;--gray:#f4f4f4}
+*{box-sizing:border-box}body{margin:0;font-family:Arial,Helvetica,sans-serif;background:#fff;color:#111;line-height:1.5}
+header{background:#111;color:#fff;padding:16px 6%;display:flex;justify-content:space-between;align-items:center;position:sticky;top:0;z-index:5}
+.logo{font-weight:800;font-size:22px}.logo span{color:var(--yellow)}
+nav a{color:#fff;text-decoration:none;margin-left:18px;font-size:14px}
+.hero{background:linear-gradient(135deg,#111 65%,#242424);color:#fff;padding:70px 6%;text-align:center}
+.badge{display:inline-block;background:var(--yellow);color:#111;padding:7px 13px;border-radius:30px;font-weight:700;font-size:13px}
+.hero h1{font-size:clamp(38px,8vw,68px);margin:18px auto 10px;max-width:900px}
+.hero h1 span{color:var(--yellow)}.hero p{max-width:650px;margin:0 auto 28px;color:#ddd;font-size:18px}
+.btn{display:inline-block;background:var(--yellow);color:#111;padding:14px 22px;border-radius:8px;text-decoration:none;font-weight:800;margin:5px;border:0;cursor:pointer}
+.btn.dark{background:#fff}.btn.whatsapp{background:#25D366;color:#fff}
+section{padding:55px 6%;max-width:1100px;margin:auto}h2{text-align:center;font-size:34px;margin:0 0 30px}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:16px}
+.card{background:var(--gray);padding:22px;border-radius:14px}.card h3{margin-top:0}
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:16px}
+.step{border:2px solid #eee;padding:22px;border-radius:14px}.num{font-size:28px;font-weight:900;color:#d3a900}
+.booking{background:#111;color:#fff;border-radius:18px;padding:28px;max-width:700px;margin:auto}
+.booking h2{color:#fff}.charge{background:var(--yellow);color:#111;padding:14px;border-radius:10px;text-align:center;font-size:20px;font-weight:800;margin-bottom:20px}
+form{display:grid;gap:12px}label{font-weight:700;font-size:14px}input,textarea,select{width:100%;padding:13px;border-radius:8px;border:1px solid #ccc;font-size:16px}
+textarea{min-height:90px}.small{font-size:12px;color:#bbb}
+.contact{text-align:center;background:#f4f4f4}.contact strong{font-size:22px}
+footer{background:#111;color:#bbb;text-align:center;padding:25px 6%;font-size:13px}
+@media(max-width:650px){nav{display:none}.hero{padding:55px 5%}section{padding:45px 5%}}
+</style>
+</head>
+<body>
+<header>
+  <div class="logo">SINGH <span>MOBILE SHOP</span></div>
+  <nav><a href="#services">Services</a><a href="#how">How It Works</a><a href="#booking">Book Pickup</a></nav>
+</header>
+
+<main>
+<section class="hero">
+  <div class="badge">HOME PICKUP & DELIVERY AVAILABLE</div>
+  <h1>Phone Repair <span>Made Easy.</span></h1>
+  <p>All mobile phone repair services with convenient home pickup and delivery in Robertsganj, Sonbhadra.</p>
+  <a class="btn" href="#booking">BOOK PICKUP — ₹99</a>
+  <a class="btn whatsapp" href="https://wa.me/918853190850?text=Hello%20Singh%20Mobile%20Shop%2C%20I%20want%20to%20book%20a%20phone%20repair%20pickup." target="_blank">WHATSAPP US</a>
+</section>
+
+<section id="services">
+<h2>Our Repair Services</h2>
+<div class="cards">
+<div class="card"><h3>📱 Display & Touch</h3><p>Display, touch and screen-related repairs.</p></div>
+<div class="card"><h3>🔋 Battery</h3><p>Battery replacement and battery-related problems.</p></div>
+<div class="card"><h3>🔌 Charging</h3><p>Charging port, charging and power issues.</p></div>
+<div class="card"><h3>🎙️ Speaker & Mic</h3><p>Speaker, microphone and audio problems.</p></div>
+<div class="card"><h3>📷 Camera</h3><p>Front and rear camera-related repairs.</p></div>
+<div class="card"><h3>⚙️ Software</h3><p>Software, booting, update and performance issues.</p></div>
+<div class="card"><h3>📶 Network</h3><p>Network, signal and connectivity problems.</p></div>
+<div class="card"><h3>🛠️ Other Repairs</h3><p>We handle all types of mobile phone repair work.</p></div>
+</div>
+</section>
+
+<section id="how">
+<h2>How It Works</h2>
+<div class="steps">
+<div class="step"><div class="num">01</div><h3>Book Pickup</h3><p>Fill the form and pay the ₹99 booking/pickup charge.</p></div>
+<div class="step"><div class="num">02</div><h3>We Collect</h3><p>We collect your phone from the provided address.</p></div>
+<div class="step"><div class="num">03</div><h3>We Repair</h3><p>We diagnose the problem and repair your phone.</p></div>
+<div class="step"><div class="num">04</div><h3>We Deliver</h3><p>Your repaired phone is delivered back to you.</p></div>
+</div>
+</section>
+
+<section id="booking">
+<div class="booking">
+<h2>Book Home Pickup</h2>
+<div class="charge">Booking / Pickup Charge: ₹99</div>
+<form onsubmit="sendWhatsApp(event)">
+<label>Customer Name<input id="name" required></label>
+<label>Mobile Number<input id="phone" type="tel" required></label>
+<label>Phone Brand & Model<input id="model" placeholder="e.g. iPhone 13 / Samsung S23" required></label>
+<label>Problem With Phone<textarea id="problem" placeholder="Describe the problem" required></textarea></label>
+<label>Pickup Address<textarea id="address" placeholder="Full home address" required></textarea></label>
+<label>Preferred Pickup Time<select id="time"><option>10 AM - 1 PM</option><option>1 PM - 4 PM</option><option>4 PM - 7 PM</option></select></label>
+<button class="btn" type="submit">CONTINUE BOOKING →</button>
+<div style="text-align:center;margin-top:8px">
+  <a class="btn" href="upi://pay?pa=8853190850@ybl&pn=Singh%20Mobile%20Shop&am=99&cu=INR">PAY ₹99 & BOOK PICKUP</a>
+</div>
+<p class="small">UPI ID: 8853190850@ybl · Tap the payment button on a supported phone/UPI app, complete ₹99 payment, then send your booking details on WhatsApp.</p>
+</form>
+</div>
+</section>
+
+<section class="contact">
+<h2>Contact Singh Mobile Shop</h2>
+<p><strong>📞 8853190850</strong></p>
+<p>Near Chaar Talla Building, Main Market, Robertsganj, Sonbhadra, U.P.</p>
+<a class="btn whatsapp" href="https://wa.me/918853190850" target="_blank">CHAT ON WHATSAPP</a>
+</section>
+</main>
+
+<footer>© 2026 Singh Mobile Shop. All rights reserved.</footer>
+
+<script>
+function sendWhatsApp(e){
+  e.preventDefault();
+  const name=document.getElementById('name').value;
+  const phone=document.getElementById('phone').value;
+  const model=document.getElementById('model').value;
+  const problem=document.getElementById('problem').value;
+  const address=document.getElementById('address').value;
+  const time=document.getElementById('time').value;
+  const msg=`Hello Singh Mobile Shop,%0A%0AI want to book home pickup.%0A%0AName: ${encodeURIComponent(name)}%0AMobile: ${encodeURIComponent(phone)}%0APhone: ${encodeURIComponent(model)}%0AProblem: ${encodeURIComponent(problem)}%0AAddress: ${encodeURIComponent(address)}%0APickup Time: ${encodeURIComponent(time)}%0A%0ABooking charge: ₹99`;
+  window.open(`https://wa.me/918853190850?text=${msg}`,'_blank');
+}
+</script>
+</body>
+</html>
